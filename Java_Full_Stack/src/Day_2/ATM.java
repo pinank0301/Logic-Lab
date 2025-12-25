@@ -1,3 +1,17 @@
+//Simple ATM Simulation
+//
+//Topic: Control Flow & Loops
+//Task: Simulate an ATM with options:
+//
+//Check Balance
+//Deposit
+//Withdraw
+//Exit
+//Start with balance = 1000.
+//Example Interaction:
+//Choice: 2
+//Enter amount: 500
+//New Balance: 1500
 package Day_2;
 import java.util.Scanner;
 public class ATM {
